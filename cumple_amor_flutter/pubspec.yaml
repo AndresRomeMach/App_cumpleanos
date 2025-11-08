@@ -1,0 +1,40 @@
+name: cumple_amor
+description: Una hermosa aplicación de cumpleaños para mi catira hermosa
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Para reproducir audio
+  audioplayers: ^6.5.1
+  
+  # Para vibración
+  vibration: ^3.1.4
+  
+  # Para animaciones avanzadas
+  flutter_animate: ^4.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/audio/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#FF1744"
+  adaptive_icon_foreground: "assets/icon/icon.png"
