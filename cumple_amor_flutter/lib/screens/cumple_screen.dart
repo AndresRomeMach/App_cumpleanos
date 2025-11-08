@@ -236,22 +236,22 @@ class _CumpleScreenState extends State<CumpleScreen>
           // 🔹 Mensaje con efecto de escritura
           Positioned(
             top: size.height * 0.40,
-            left: size.width * 0.04,
-            right: size.width * 0.04,
+            left: size.width * 0.05,
+            right: size.width * 0.05,
             child: Container(
-              height: size.height * 0.48,
-              padding: const EdgeInsets.all(16),
+              height: size.height * 0.42,
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
               child: SingleChildScrollView(
                 child: Stack(
                   children: [
                     // Borde negro (sombra)
                     Text(
                       _mensajeMostrado,
-                      textAlign: TextAlign.center,
+                      textAlign: TextAlign.justify,
                       style: TextStyle(
-                        fontSize: 16,
+                        fontSize: 12,
                         color: Colors.black,
-                        height: 1.5,
+                        height: 1.32,
                         fontWeight: FontWeight.w500,
                         shadows: List.generate(
                           8,
@@ -268,11 +268,11 @@ class _CumpleScreenState extends State<CumpleScreen>
                     // Texto blanco principal
                     Text(
                       _mensajeMostrado,
-                      textAlign: TextAlign.center,
+                      textAlign: TextAlign.justify,
                       style: const TextStyle(
-                        fontSize: 16,
+                        fontSize: 12,
                         color: Colors.white,
-                        height: 1.5,
+                        height: 1.32,
                         fontWeight: FontWeight.w500,
                       ),
                     ),
@@ -299,7 +299,7 @@ class _CumpleScreenState extends State<CumpleScreen>
           // 🔹 Corazón final
           if (_mostrarCorazonFinal)
             Positioned(
-              bottom: size.height * 0.15,
+              bottom: size.height * 0.20,
               left: size.width * 0.5 - 40,
               child: FadeTransition(
                 opacity: _corazonAnimation,
